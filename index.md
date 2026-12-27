@@ -5,7 +5,7 @@ Welcome to my Southern New Hampshire University (SNHU) CS-499 Computer Science C
 ## Capstone Overview
 * **Professional Self-Assessment:** *(Coming in Module 7)*
 * **Informal Code Review:** *(Coming in Module 2)*
-* **Artifact:** CS-360 Inventory Management Application ([Original Code](https://github.com) | [Enhanced Code](#))
+* **Artifact:** CS-360 Inventory Management Application ([Original Code](https://github.com /ArturMierzejewski/arturmierzejewski.github.io/tree/main/original-code) | [Enhanced Code](#))
 
 ## Planned Enhancements
 1. **Software Engineering and Design:** Architectural refactoring, modular UI/business logic separation, and input validation.
