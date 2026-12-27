@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">InventoryManagement</string>
+    <string name="logout">Logout</string>
+    <string name="current_inventory_stock">Current Inventory Stock</string>
+    <string name="item_name">Item Name</string>
+    <string name="qty">Qty</string>
+    <string name="add_item_to_stock">Add Item to Stock</string>
+    <string name="create_account">Create Account</string>
+    <string name="sign_in">Sign In</string>
+    <string name="password">Password</string>
+    <string name="employee_id_4_digits">Employee ID (4-digits)</string>
+    <string name="username">Username</string>
+    <string name="stocktrack_login">Stock Track Login</string>
+    <string name="inventory_qty_format">%1$s (Qty: %2$d)</string>
+    <string name="no_search_matches_found">No products match your search query.</string>
+    <string name="no_inventory_records">No inventory records found.</string>
+    <string name="sms_failed_to_deploy">SMS failed to deploy.</string>
+    <string name="already_have_an_account_sign_in">Already have an account?   Sign In</string>
+    <string name = "location_hint_note">"#" means location</string>
+    <string name = "inventory_list_description">Inventory items scroller list container</string>
+</resources>

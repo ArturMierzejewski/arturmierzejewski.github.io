@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F8F9FA"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#F8F9FA"
+        android:padding="24dp">
+        <!--app title header-->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/stocktrack_login"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Username field -->
+        <EditText
+            android:id="@+id/edit_username"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints="username"
+            android:hint="@string/username"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="20sp"
+            android:textColor="#000000"
+            android:textColorHint="#000000"
+            android:layout_marginBottom="12dp"
+            />
+
+        <!-- 4-digit employee id verification input-->
+        <!--gone so it is completely invisible on boot-->
+        <EditText
+            android:id="@+id/edit_employee_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints="username"
+            android:hint="@string/employee_id_4_digits"
+            android:inputType="number"
+            android:maxLength="4"
+            android:minHeight="48dp"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textColorHint="#000000"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone"
+            />
+
+        <!-- Password field -->
+        <EditText
+            android:id="@+id/edit_password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints="password"
+            android:hint="@string/password"
+            android:inputType="textPassword"
+            android:minHeight="48dp"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textColorHint="#000000"
+            android:layout_marginBottom="32dp"
+            />
+
+        <!--sign in button-->
+        <Button
+            android:id="@+id/btn_login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sign_in"
+            android:minHeight="48dp"
+            android:textColor="#000000"
+            android:backgroundTint="#E0E0E0"
+            android:textSize="20sp"
+            android:layout_marginBottom="8dp"
+            />
+
+        <!--create account button toggle-->
+        <Button
+            android:id="@+id/btn_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="?android:attr/borderlessButtonStyle"
+            android:text="@string/create_account"
+            android:minHeight="48dp"
+            android:textColor="#1976D2"
+            android:textSize="20sp"
+            />
+<!--Back to log in toggle button-->
+        <Button
+            android:id="@+id/btn_back_to_login"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/already_have_an_account_sign_in"
+            android:minHeight="48dp"
+            android:textColor="#1976D2"
+            android:textSize="20sp"
+            android:visibility="gone"
+            />
+    </LinearLayout>
+</ScrollView>
