@@ -1,4 +1,4 @@
-Artur Mierzejewski — Computer Science ePortfolio
+# Artur Mierzejewski — Computer Science ePortfolio
 
 Welcome to my Southern New Hampshire University (SNHU) CS-499 Computer Science Capstone ePortfolio. My career specialization focuses on **Full-Stack Development**, and this portfolio showcases my growth in software engineering, algorithmic optimization, and database management.
 
